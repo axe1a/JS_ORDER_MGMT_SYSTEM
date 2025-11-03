@@ -1,0 +1,67 @@
+/* POS SYSTEM CSS */
+
+body { 
+    background-color: #e8e8eb !important; 
+}
+.card, .card-header, .card-body { 
+    border-radius: 12px; 
+}
+.stat-card {
+    border: none;
+    color: #fff;
+    height: 140px; /* equal height across all stat cards */
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 16px;
+    width: 100%;
+    border-radius: 12px;
+}
+.stat-card.brown {
+    background-color: #a5661e;
+    color: #fff;
+}
+.stat-card.green {
+    background-color: #2a5748;
+    color: #fff;
+}
+.stat-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin: 0 0 0.35rem 0;
+    color: inherit;
+    background: transparent;
+}
+.stat-value {
+    font-size: 2rem; /* keep consistent so heights match */
+    line-height: 1;
+    font-family: 'Tropikal', serif;
+    color: inherit;
+    background: transparent;
+}
+.card-header, .card-title {
+    background: transparent !important;
+    color: #2a5748 !important;
+    font-family: 'Tropikal', serif;
+}
+.btn-primary, .btn-primary:active, .btn-primary:focus {
+    background-color: #2a5748 !important;
+    border: none;
+}
+.btn-primary:hover {
+    background-color: #a5661e !important;
+}
+.btn-success, .btn-success:active, .btn-success:focus {
+    background-color: #a5661e !important;
+    border: none;
+}
+.btn-success:hover {
+    background-color: #7a4201 !important;
+}
+.form-control, .form-label { font-family: 'Montserrat', sans-serif; }
